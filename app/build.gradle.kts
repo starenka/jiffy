@@ -63,7 +63,7 @@ android {
 dependencies {
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.json:json:20260814") // Android's org.json is stubbed in JVM unit tests
-    implementation("org.apache.sshd:sshd-core:2.20.1")
+    implementation("org.apache.sshd:sshd-core:2.21.0")
     implementation("org.apache.sshd:sshd-sftp:2.20.1")
     implementation("org.apache.sshd:sshd-mina:2.20.1")
     implementation("org.bouncycastle:bcprov-jdk18on:1.87")
